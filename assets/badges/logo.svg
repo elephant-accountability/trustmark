@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img"
+     aria-labelledby="title desc">
+  <title id="title">Trustmark — by Elephant Accountability</title>
+  <desc id="desc">Trustmark, the agent-discoverability and agent-commerce certification standard issued by Elephant Accountability. Open spec, public methodology, Bronze/Silver/Gold tiers.</desc>
+
+  <defs>
+    <style>
+      .ink       { fill: #002E36; }
+      .ink-mid   { fill: #004953; }
+      .paper     { fill: #FAF7EE; }
+      .muted     { fill: #6B6B6B; }
+      .gold      { fill: #C5961B; }
+      .hair-ink  { stroke: #002E36; stroke-width: 0.7; fill: none; }
+      .hair-thick { stroke: #002E36; stroke-width: 1.4; fill: none; }
+      .hair-gold { stroke: #C5961B; stroke-width: 0.7; fill: none; }
+      .word-xl   { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                   font-weight: 700; letter-spacing: 0.20em; text-transform: uppercase; }
+      .word-md   { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                   font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+      .word-sm   { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                   font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+      .serif-it  { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+                   font-style: italic; }
+    </style>
+  </defs>
+
+  <!-- Paper field -->
+  <rect x="0" y="0" width="240" height="240" class="paper"/>
+
+  <!-- Outer hairline frame — institutional, not decorative -->
+  <rect x="8" y="8" width="224" height="224" class="hair-ink"/>
+
+  <!-- Inner second rule — gives the mark the "official seal" weight -->
+  <rect x="12" y="12" width="216" height="216" class="hair-ink"/>
+
+  <!-- ─── Top section: brand mark + corner ticks ─────────────────────────── -->
+  <!-- Corner ticks (subtle "registered seal" cue, like a survey marker) -->
+  <line x1="22" y1="12" x2="22" y2="22" class="hair-ink"/>
+  <line x1="12" y1="22" x2="22" y2="22" class="hair-ink"/>
+  <line x1="218" y1="12" x2="218" y2="22" class="hair-ink"/>
+  <line x1="218" y1="22" x2="228" y2="22" class="hair-ink"/>
+  <line x1="22" y1="218" x2="22" y2="228" class="hair-ink"/>
+  <line x1="12" y1="218" x2="22" y2="218" class="hair-ink"/>
+  <line x1="218" y1="218" x2="218" y2="228" class="hair-ink"/>
+  <line x1="218" y1="218" x2="228" y2="218" class="hair-ink"/>
+
+  <!-- Brand mark — the geometric "E" tusk, scaled up to 1.8x for visual weight -->
+  <g transform="translate(95, 36) scale(1.8)">
+    <path d="M3 5h22v3H8v4.5h13v3H8V20h17v3H3V5z" class="ink"/>
+    <circle cx="22" cy="22.5" r="2.2" class="ink" opacity="0.5"/>
+  </g>
+
+  <!-- ─── Middle section: TRUSTMARK wordmark, big and centered ─────────── -->
+  <text x="120" y="120" text-anchor="middle" class="word-xl ink" font-size="22">TRUSTMARK</text>
+
+  <!-- Hairline rule beneath the wordmark, framed by gold ticks -->
+  <line x1="60" y1="132" x2="180" y2="132" class="hair-thick"/>
+  <line x1="60" y1="132" x2="60" y2="138" class="hair-gold"/>
+  <line x1="180" y1="132" x2="180" y2="138" class="hair-gold"/>
+
+  <!-- Italic serif tagline — the one editorial moment per the brand voice -->
+  <text x="120" y="156" text-anchor="middle" class="serif-it ink-mid" font-size="13">an open standard for</text>
+  <text x="120" y="173" text-anchor="middle" class="serif-it ink-mid" font-size="13">agent-discoverable commerce</text>
+
+  <!-- ─── Bottom section: issuing authority + version ─────────────────── -->
+  <line x1="40" y1="190" x2="200" y2="190" class="hair-ink"/>
+  <text x="120" y="205" text-anchor="middle" class="word-sm ink" font-size="9">By Elephant Accountability</text>
+  <text x="120" y="220" text-anchor="middle" class="word-sm muted" font-size="7">EVI Spec v1.0 &#183; Open Methodology</text>
+</svg>

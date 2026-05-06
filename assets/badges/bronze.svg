@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img"
+     aria-labelledby="title desc">
+  <title id="title">Trustmark Certified — Bronze</title>
+  <desc id="desc">Elephant Accountability EVI Bronze certification mark. Domain meets the agent-discoverable minimum bar (EVI greater than or equal to 50).</desc>
+
+  <defs>
+    <style>
+      .ink     { fill: #002E36; }
+      .paper   { fill: #FAF7EE; }
+      .muted   { fill: #6B6B6B; }
+      .accent  { fill: #B07A2C; }
+      .hair    { stroke: #002E36; stroke-width: 0.6; fill: none; }
+      .accent-hair { stroke: #B07A2C; stroke-width: 0.8; fill: none; }
+      .word    { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                 font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+      .micro   { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                 font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+    </style>
+  </defs>
+
+  <!-- Paper field -->
+  <rect x="0" y="0" width="180" height="180" class="paper"/>
+
+  <!-- Outer hairline frame — single 0.6px rule, no rounded corners -->
+  <rect x="6" y="6" width="168" height="168" class="hair"/>
+
+  <!-- Inner double rule beneath the wordmark — etched, restrained -->
+  <line x1="34" y1="80" x2="146" y2="80" class="hair"/>
+  <line x1="34" y1="83" x2="146" y2="83" class="hair"/>
+
+  <!-- Brand mark — the geometric "E" tusk from the parent system -->
+  <g transform="translate(76, 18) scale(1.0)">
+    <path d="M3 5h22v3H8v4.5h13v3H8V20h17v3H3V5z" class="ink"/>
+    <circle cx="22" cy="22.5" r="2.2" class="ink" opacity="0.5"/>
+  </g>
+
+  <!-- Wordmark — TRUSTMARK CERTIFIED set in spaced caps -->
+  <text x="90" y="61" text-anchor="middle" class="word ink" font-size="9.5">TRUSTMARK</text>
+  <text x="90" y="74" text-anchor="middle" class="word ink" font-size="7">CERTIFIED</text>
+
+  <!-- Tier chevron stack — single chevron for Bronze -->
+  <g transform="translate(90, 102)">
+    <polygon points="-8,-3 0,3 8,-3" class="accent"/>
+  </g>
+
+  <!-- Tier label -->
+  <text x="90" y="129" text-anchor="middle" class="word accent" font-size="14">BRONZE</text>
+
+  <!-- Score threshold — fine-print grey -->
+  <text x="90" y="146" text-anchor="middle" class="micro muted" font-size="7.5">EVI &#8805; 50</text>
+
+  <!-- Bottom hairline rule before the URL -->
+  <line x1="48" y1="155" x2="132" y2="155" class="hair"/>
+
+  <!-- Verification URL -->
+  <text x="90" y="167" text-anchor="middle" class="micro muted" font-size="6.5">eaccountability.org/trustmark</text>
+</svg>

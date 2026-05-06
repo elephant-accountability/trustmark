@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img"
+     aria-labelledby="title desc">
+  <title id="title">Trustmark Certified — Silver</title>
+  <desc id="desc">Elephant Accountability EVI Silver certification mark. Domain meets the agent-discoverable plus indexable bar (EVI greater than or equal to 65, weekly observations for at least 30 days, median rubric grade greater than or equal to 1.5).</desc>
+
+  <defs>
+    <style>
+      .ink     { fill: #002E36; }
+      .paper   { fill: #FAF7EE; }
+      .muted   { fill: #6B6B6B; }
+      .accent  { fill: #6E7B86; }
+      .hair    { stroke: #002E36; stroke-width: 0.6; fill: none; }
+      .word    { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                 font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+      .micro   { font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
+                 font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="180" height="180" class="paper"/>
+  <rect x="6" y="6" width="168" height="168" class="hair"/>
+
+  <line x1="34" y1="80" x2="146" y2="80" class="hair"/>
+  <line x1="34" y1="83" x2="146" y2="83" class="hair"/>
+
+  <g transform="translate(76, 18) scale(1.0)">
+    <path d="M3 5h22v3H8v4.5h13v3H8V20h17v3H3V5z" class="ink"/>
+    <circle cx="22" cy="22.5" r="2.2" class="ink" opacity="0.5"/>
+  </g>
+
+  <text x="90" y="61" text-anchor="middle" class="word ink" font-size="9.5">TRUSTMARK</text>
+  <text x="90" y="74" text-anchor="middle" class="word ink" font-size="7">CERTIFIED</text>
+
+  <!-- Two chevrons stacked vertically for Silver -->
+  <g transform="translate(90, 99)">
+    <polygon points="-8,-3 0,3 8,-3" class="accent"/>
+    <polygon points="-8,3 0,9 8,3" class="accent"/>
+  </g>
+
+  <text x="90" y="131" text-anchor="middle" class="word accent" font-size="14">SILVER</text>
+  <text x="90" y="146" text-anchor="middle" class="micro muted" font-size="7.5">EVI &#8805; 65</text>
+
+  <line x1="48" y1="155" x2="132" y2="155" class="hair"/>
+  <text x="90" y="167" text-anchor="middle" class="micro muted" font-size="6.5">eaccountability.org/trustmark</text>
+</svg>
